@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Quran</title>
+<link rel="stylesheet" href="page.css">
+<link rel="stylesheet" href="app.css">
+<script src="early.js"></script>
+</head>
+<body>
+<main id="reading" hidden>
+  <header><b id="surah"></b><span id="where"></span></header>
+  <div id="view">
+    <div id="track">
+      <div class="cut"><div class="leaf" data-k="-1"><div class="qframe"><div></div></div></div></div>
+      <div class="cut"><div class="leaf" data-k="0"><div class="qframe"><div></div></div></div></div>
+      <div class="cut"><div class="leaf" data-k="1"><div class="qframe"><div></div></div></div></div>
+      <div id="under"></div>
+      <div id="lift"></div>
+      <div id="back"><div class="qframe"></div><div id="roll"></div></div>
+    </div>
+  </div>
+  <nav>
+    <button type="button" id="home-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8M5.5 9v12h13V9"/></svg>Home</button>
+    <button type="button" id="mark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg>Bookmark</button>
+    <button type="button" id="text-size"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 20 7-16 7 16M4.5 14.5h9M16 20l3.5-8 3.5 8M17.3 17h4.4"/></svg>Text size</button>
+  </nav>
+</main>
+<section id="home">
+  <div class="scroll">
+    <p id="failure" role="alert" hidden></p>
+    <button type="button" class="qframe" id="continue" disabled>
+      <span class="qpage"></span>
+      <b id="home-surah"></b>
+      <span id="home-where"></span>
+      <span class="main" id="home-go">Continue reading</span>
+    </button>
+    <button type="button" id="earlier" hidden></button>
+    <div id="cells" role="img"></div>
+    <p id="percent"></p>
+    <p id="days"></p>
+    <p id="finished" hidden></p>
+    <button type="button" id="to-calendar" disabled>Reading calendar</button>
+    <h2>My surahs</h2>
+    <div id="kept"></div>
+  </div>
+  <div class="tabs">
+    <button type="button" id="to-surahs" disabled>Surahs</button>
+    <button type="button" id="to-paras" disabled>Paras</button>
+    <button type="button" id="to-bookmarks" disabled>Bookmarks</button>
+    <button type="button" id="to-settings" disabled>Settings</button>
+  </div>
+</section>
+<section id="list" hidden>
+  <h1></h1>
+  <div class="scroll"></div>
+  <div class="foot pair"></div>
+  <nav></nav>
+</section>
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <div>
+    <h2 id="sheet-title">Text size</h2>
+    <button type="button" data-size="13"><span lang="ar" dir="rtl"></span><span>Small<br>13 lines</span></button>
+    <button type="button" data-size="11"><span lang="ar" dir="rtl"></span><span>Medium<br>11 lines</span></button>
+    <button type="button" data-size="9"><span lang="ar" dir="rtl"></span><span>Large<br>9 lines</span></button>
+  </div>
+</dialog>
+<dialog id="end" aria-labelledby="end-text">
+  <p id="end-text"></p>
+  <button type="button" class="main" id="end-yes"></button>
+  <button type="button" id="end-no">Stay here</button>
+</dialog>
+<dialog id="licences" aria-labelledby="licences-title">
+  <h2 id="licences-title">Licences</h2>
+  <pre></pre>
+  <button type="button" class="main">Close</button>
+</dialog>
+<dialog id="notice">
+  <p>Your saved place could not be read. The book starts from the beginning.</p>
+  <button type="button" class="main">OK</button>
+</dialog>
+<script src="page.js"></script>
+<script src="state.js"></script>
+<script src="app.js"></script>
+<script src="home.js"></script>
+</body>
+</html>

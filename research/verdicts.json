@@ -1,0 +1,695 @@
+[
+ {
+  "ayah": "2:41",
+  "page": 7,
+  "line": 7,
+  "ours": "وَاِيَّايَ",
+  "king_fahd": "وَّاِيَّايَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "2:231",
+  "page": 37,
+  "line": 8,
+  "ours": "وَاذْكُرُوْا",
+  "king_fahd": "وَّاذْكُرُوْا",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "2:238",
+  "page": 39,
+  "line": 7,
+  "ours": "حٰفِظُوْا",
+  "king_fahd": "حَافِظُوْا",
+  "verdict": "print=king_fahd",
+  "note": "full alef, as King Fahd; same sound",
+  "use": "حَافِظُوْا"
+ },
+ {
+  "ayah": "3:24",
+  "page": 53,
+  "line": 4,
+  "ours": "وَغَرَّهُمْ",
+  "king_fahd": "وَّغَرَّهُمْ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "3:158",
+  "page": 71,
+  "line": 1,
+  "ours": "لَا۟اِلَي",
+  "king_fahd": "لَاِالَي",
+  "verdict": "print=king_fahd",
+  "note": "plain alef then alef, kasra under the lam-alef; same sound",
+  "use": "لَاِالَي"
+ },
+ {
+  "ayah": "3:158",
+  "page": 71,
+  "line": 1,
+  "ours": "لَا۟اِلَي",
+  "king_fahd": "لَاِالَي",
+  "verdict": "print=king_fahd",
+  "note": "same word as the entry before",
+  "use": "لَاِالَي"
+ },
+ {
+  "ayah": "4:15",
+  "page": 80,
+  "line": 7,
+  "ours": "يَتَوَفّٰهُنَّ",
+  "king_fahd": "يَتَوَفّٰىهُنَّ",
+  "verdict": "print=king_fahd",
+  "note": "yeh tooth is printed; same sound",
+  "use": "يَتَوَفّٰىهُنَّ"
+ },
+ {
+  "ayah": "4:92",
+  "page": 93,
+  "line": 1,
+  "ours": "خَطَـًٔاۚ",
+  "king_fahd": "خَطَأًۚ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "4:92",
+  "page": 93,
+  "line": 1,
+  "ours": "خَطَـًٔا",
+  "king_fahd": "خَطَأً",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "4:93",
+  "page": 93,
+  "line": 7,
+  "ours": "خٰلِدًا",
+  "king_fahd": "خَالِدًا",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "4:109",
+  "page": 96,
+  "line": 6,
+  "ours": "جٰدَلْتُمْ",
+  "king_fahd": "جَادَلْتُمْ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "4:157",
+  "page": 103,
+  "line": 7,
+  "ours": "يَقِيْنًاۢ",
+  "king_fahd": "يَقِيْنًاۙ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "4:158",
+  "page": 103,
+  "line": 7,
+  "ours": "بَلْ",
+  "king_fahd": "ۭ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "6:34",
+  "page": 131,
+  "line": 15,
+  "ours": "نَّبَإِي۟",
+  "king_fahd": "نَّبَا۟ئِ",
+  "verdict": "keep ours",
+  "note": "print has only a kasra under the alef and a bare yeh; matches neither file exactly, same sound; ours kept"
+ },
+ {
+  "ayah": "6:128",
+  "page": 144,
+  "line": 8,
+  "ours": "اَوْلِيٰ࢜ؤُهُمْ",
+  "king_fahd": "اَوْلِيٰ࢜ـُٔهُمْ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "7:165",
+  "page": 172,
+  "line": 4,
+  "ours": "بَىِٕيْسٍۭ",
+  "king_fahd": "بَـِٕيْسٍۭ",
+  "verdict": "keep ours",
+  "note": "encoding only"
+ },
+ {
+  "ayah": "7:166",
+  "page": 172,
+  "line": 6,
+  "ours": "خٰسِىِٕيْنَ",
+  "king_fahd": "خٰسِـِٕيْنَ",
+  "verdict": "keep ours",
+  "note": "encoding only"
+ },
+ {
+  "ayah": "9:30",
+  "page": 191,
+  "line": 12,
+  "ours": "قٰتَلَهُمُ",
+  "king_fahd": "قَاتَلَهُمُ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "10:63",
+  "page": 216,
+  "line": 2,
+  "ours": "الَّذِيْنَ",
+  "king_fahd": "اَلَّذِيْنَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "11:32",
+  "page": 225,
+  "line": 7,
+  "ours": "جٰدَلْتَنَا",
+  "king_fahd": "جَادَلْتَنَا",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "11:79",
+  "page": 230,
+  "line": 11,
+  "ours": "بَنٰتِكَ",
+  "king_fahd": "بَنَاتِكَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "14:37",
+  "page": 260,
+  "line": 5,
+  "ours": "اَفْىِٕدَةً",
+  "king_fahd": "اَفْـِٕدَةً",
+  "verdict": "keep ours",
+  "note": "encoding only"
+ },
+ {
+  "ayah": "15:71",
+  "page": 265,
+  "line": 14,
+  "ours": "بَنٰتِيْٓ",
+  "king_fahd": "بَنَاتِيْٓ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "19:74",
+  "page": 310,
+  "line": 13,
+  "ours": "وَّرِءْيًا",
+  "king_fahd": "وَّرِئْيًا",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "20:63",
+  "page": 315,
+  "line": 12,
+  "ours": "هٰذٰىنِ",
+  "king_fahd": "هٰذٰنِ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "21:88",
+  "page": 329,
+  "line": 11,
+  "ours": "نُـْۨجِي",
+  "king_fahd": "نُۨجِي",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "26:120",
+  "page": 372,
+  "line": 3,
+  "ours": "الْبٰقِيْنَ",
+  "king_fahd": "الْبَاقِيْنَؕ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "27:21",
+  "page": 378,
+  "line": 8,
+  "ours": "لَاَاَذْبَحَنَّهٗٓ",
+  "king_fahd": "لَاَاذْبَحَنَّهٗٓ",
+  "verdict": "print=king_fahd",
+  "note": "only lam and first alef carry fatha; ours had one fatha too many",
+  "use": "لَاَاذْبَحَنَّهٗٓ"
+ },
+ {
+  "ayah": "27:64",
+  "page": 382,
+  "line": 12,
+  "ours": "بُرْهَانَكُمْ",
+  "king_fahd": "بُرهَانَكُمْ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "28:35",
+  "page": 389,
+  "line": 15,
+  "ours": "بِاٰيٰتِنَآۚۛ",
+  "king_fahd": "بِاٰيٰتِنَاۛۚ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "28:48",
+  "page": 391,
+  "line": 11,
+  "ours": "تَظٰهَرَاࣟࣞ",
+  "king_fahd": "تَظَاهَرَاࣞ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "29:6",
+  "page": 397,
+  "line": 1,
+  "ours": "جَاهَدَ",
+  "king_fahd": "جٰهَدَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "29:8",
+  "page": 397,
+  "line": 4,
+  "ours": "جَاهَدٰكَ",
+  "king_fahd": "جٰهَدٰكَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "29:69",
+  "page": 404,
+  "line": 8,
+  "ours": "جَاهَدُوْا",
+  "king_fahd": "جٰهَدُوْا",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "30:45",
+  "page": 409,
+  "line": 6,
+  "ours": "الصَّلِحٰتِ",
+  "king_fahd": "الصّٰلِحٰتِ",
+  "verdict": "print=king_fahd",
+  "note": "standing alef on sad is printed; ours had lost it",
+  "use": "الصّٰلِحٰتِ"
+ },
+ {
+  "ayah": "30:46",
+  "page": 409,
+  "line": 7,
+  "ours": "الرِّيَاحَ",
+  "king_fahd": "الرِّيٰحَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "31:15",
+  "page": 412,
+  "line": 7,
+  "ours": "جَاهَدٰكَ",
+  "king_fahd": "جٰهَدٰكَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "33:6",
+  "page": 418,
+  "line": 15,
+  "ours": "اَوْلِيٰ࢜ىِٕكُمْ",
+  "king_fahd": "اَوْلِيٰ࢜ـِٕكُمْ",
+  "verdict": "keep ours",
+  "note": "encoding only"
+ },
+ {
+  "ayah": "33:44",
+  "page": 424,
+  "line": 1,
+  "ours": "وَاَعَدَّ",
+  "king_fahd": "وَّاَعَدَّ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "34:53",
+  "page": 434,
+  "line": 5,
+  "ours": "وَّقَدْ",
+  "king_fahd": "وَقَدْ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "35:43",
+  "page": 439,
+  "line": 13,
+  "ours": "السَّيِّىءِؕ",
+  "king_fahd": "السَّيِّئِؕ",
+  "verdict": "print=king_fahd",
+  "note": "hamza sits on the yeh; same sound",
+  "use": "السَّيِّئِؕ"
+ },
+ {
+  "ayah": "37:52",
+  "page": 447,
+  "line": 13,
+  "ours": "اَىِٕنَّكَ",
+  "king_fahd": "ءَاِنَّكَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "37:77",
+  "page": 448,
+  "line": 13,
+  "ours": "الْبٰقِيْنَ",
+  "king_fahd": "الْبَاقِيْنَؗۖ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "37:125",
+  "page": 450,
+  "line": 11,
+  "ours": "الْخَالِقِيْنَ",
+  "king_fahd": "الْخٰلِقِيْنَۙ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "39:29",
+  "page": 461,
+  "line": 13,
+  "ours": "مُتَشٰكِسُوْنَ",
+  "king_fahd": "مُتَشَاكِسُوْنَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "39:56",
+  "page": 464,
+  "line": 15,
+  "ours": "فَرَّطْتُ",
+  "king_fahd": "فَرَّطْتُّ",
+  "verdict": "print=king_fahd",
+  "note": "doubling mark on teh is printed; ours had lost it",
+  "use": "فَرَّطْتُّ"
+ },
+ {
+  "ayah": "40:5",
+  "page": 467,
+  "line": 10,
+  "ours": "وَجٰدَلُوْا",
+  "king_fahd": "وَجَادَلُوْا",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "40:16",
+  "page": 468,
+  "line": 14,
+  "ours": "بٰرِزُوْنَ࣢ۚ",
+  "king_fahd": "بَارِزُوْنَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "40:18",
+  "page": 469,
+  "line": 3,
+  "ours": "كٰظِمِيْنَ࣢ؕ",
+  "king_fahd": "كَاظِمِيْنَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "41:31",
+  "page": 480,
+  "line": 5,
+  "ours": "اَوْلِيٰ࢜ؤُكُمْ",
+  "king_fahd": "اَوْلِيٰ࢜ـُٔكُمْ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "43:49",
+  "page": 492,
+  "line": 15,
+  "ours": "السّٰحِرُ",
+  "king_fahd": "السَّاحِرُ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "48:22",
+  "page": 513,
+  "line": 13,
+  "ours": "قٰتَلَكُمُ",
+  "king_fahd": "قَاتَلَكُمُ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "48:29",
+  "page": 515,
+  "line": 4,
+  "ours": "شَطْـَٔهٗ",
+  "king_fahd": "شَطْاَهٗ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "49:11",
+  "page": 516,
+  "line": 14,
+  "ours": "الِاسْمُ",
+  "king_fahd": "الاِسْمُ",
+  "verdict": "keep ours",
+  "note": "kasra under the lam-alef; ours kept"
+ },
+ {
+  "ayah": "55:24",
+  "page": 532,
+  "line": 6,
+  "ours": "الْمُنْشَـٰٔتُ",
+  "king_fahd": "الْمُنْشَاٰتُ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "56:23",
+  "page": 535,
+  "line": 4,
+  "ours": "اللُّؤْلُوءِ",
+  "king_fahd": "اللُّؤْلُؤِ",
+  "verdict": "print=king_fahd",
+  "note": "hamza sits on the waw; same sound",
+  "use": "اللُّؤْلُؤِ"
+ },
+ {
+  "ayah": "57:10",
+  "page": 538,
+  "line": 13,
+  "ours": "وَقٰتَلَؕ",
+  "king_fahd": "وَقَاتَلَؕ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "57:10",
+  "page": 538,
+  "line": 14,
+  "ours": "وَقٰتَلُوْاؕ",
+  "king_fahd": "وَقَاتَلُوْاؕ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "59:9",
+  "page": 546,
+  "line": 12,
+  "ours": "تَبَوَّؤُ",
+  "king_fahd": "تَبَوَّءُو",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "60:9",
+  "page": 550,
+  "line": 8,
+  "ours": "قٰتَلُوْكُمْ",
+  "king_fahd": "قَاتَلُوْكُمْ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "60:9",
+  "page": 550,
+  "line": 8,
+  "ours": "وَظٰهَرُوْا",
+  "king_fahd": "وَظَاهَرُوْا",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "63:4",
+  "page": 555,
+  "line": 3,
+  "ours": "قٰتَلَهُمُ",
+  "king_fahd": "قَاتَلَهُمُ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "69:37",
+  "page": 569,
+  "line": 2,
+  "ours": "الْخَاطِـُٔوْنَ",
+  "king_fahd": "الْخٰطِـُٔوْنَࣖ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "78:12",
+  "page": 586,
+  "line": 7,
+  "ours": "وَّبَنَيْنَا",
+  "king_fahd": "وَبَنَيْنَا",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "78:22",
+  "page": 586,
+  "line": 13,
+  "ours": "لِّلطَّاغِيْنَ",
+  "king_fahd": "لِّلطّٰغِيْنَ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "78:40",
+  "page": 587,
+  "line": 10,
+  "ours": "الْكٰفِرُ",
+  "king_fahd": "الْكَافِرُ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "80:14",
+  "page": 589,
+  "line": 13,
+  "ours": "مُّطَهَّرَةٍۭ",
+  "king_fahd": "مُّطَهَّرَةٍۙ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "80:15",
+  "page": 589,
+  "line": 13,
+  "ours": "بِاَيْدِيْ",
+  "king_fahd": "ۭ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "82:11",
+  "page": 592,
+  "line": 4,
+  "ours": "كَاتِبِيْنَ",
+  "king_fahd": "كٰتِبِيْنَۙ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "82:14",
+  "page": 592,
+  "line": 5,
+  "ours": "وَاِنَّ",
+  "king_fahd": "وَّاِنَّ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "83:26",
+  "page": 593,
+  "line": 11,
+  "ours": "الْمُتَنَافِسُوْنَ",
+  "king_fahd": "الْمُتَنٰفِسُوْنَؕ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "97:4",
+  "page": 604,
+  "line": 6,
+  "ours": "مِنْ",
+  "king_fahd": "مِّنْ",
+  "verdict": "keep ours",
+  "note": "print matches ours"
+ },
+ {
+  "ayah": "36:20",
+  "page": 441,
+  "line": 14,
+  "ours": "يَّسْعٰي",
+  "king_fahd": "",
+  "verdict": "keep ours",
+  "note": "print has no small zain, so none is added"
+ },
+ {
+  "ayah": "30:54",
+  "page": 410,
+  "line": 6,
+  "ours": "ضُؔعْفٍ",
+  "king_fahd": "",
+  "verdict": "keep ours",
+  "note": "print has damma with the small mark above, as ours"
+ },
+ {
+  "ayah": "30:54",
+  "page": 410,
+  "line": 7,
+  "ours": "ضُؔعْفٍ",
+  "king_fahd": "",
+  "verdict": "keep ours",
+  "note": "print has damma with the small mark above, as ours"
+ },
+ {
+  "ayah": "30:54",
+  "page": 410,
+  "line": 8,
+  "ours": "ضُؔعْفًا",
+  "king_fahd": "",
+  "verdict": "keep ours",
+  "note": "print has damma with the small mark above, as ours"
+ }
+]

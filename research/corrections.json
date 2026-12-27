@@ -1,0 +1,66 @@
+[
+ {
+  "ayah": "2:238",
+  "word": 1,
+  "old": "حٰفِظُوْا",
+  "new": "حَافِظُوْا",
+  "why": "full alef printed; same sound",
+  "source": "15-line Pakistani print, read 25-12-2026 (research/verdicts.json)"
+ },
+ {
+  "ayah": "3:158",
+  "word": 5,
+  "old": "لَا۟اِلَي",
+  "new": "لَاِالَي",
+  "why": "plain alef then alef, kasra under the lam-alef; same sound",
+  "source": "15-line Pakistani print, read 25-12-2026 (research/verdicts.json)"
+ },
+ {
+  "ayah": "4:15",
+  "word": 16,
+  "old": "يَتَوَفّٰهُنَّ",
+  "new": "يَتَوَفّٰىهُنَّ",
+  "why": "yeh tooth printed; same sound",
+  "source": "15-line Pakistani print, read 25-12-2026 (research/verdicts.json)"
+ },
+ {
+  "ayah": "27:21",
+  "word": 5,
+  "old": "لَاَاَذْبَحَنَّهٗٓ",
+  "new": "لَاَاذْبَحَنَّهٗٓ",
+  "why": "one fatha too many on the second alef",
+  "source": "15-line Pakistani print, read 25-12-2026 (research/verdicts.json)"
+ },
+ {
+  "ayah": "30:45",
+  "word": 5,
+  "old": "الصَّلِحٰتِ",
+  "new": "الصّٰلِحٰتِ",
+  "why": "long a missing after sad",
+  "source": "15-line Pakistani print, read 25-12-2026 (research/verdicts.json)"
+ },
+ {
+  "ayah": "35:43",
+  "word": 5,
+  "old": "السَّيِّىءِؕ",
+  "new": "السَّيِّي͏ٔ͏ِؕ",
+  "why": "hamza printed on the yeh; same sound",
+  "source": "15-line Pakistani print, read 25-12-2026 (research/verdicts.json)"
+ },
+ {
+  "ayah": "39:56",
+  "word": 7,
+  "old": "فَرَّطْتُ",
+  "new": "فَرَّطْتُّ",
+  "why": "doubling on teh missing",
+  "source": "15-line Pakistani print, read 25-12-2026 (research/verdicts.json)"
+ },
+ {
+  "ayah": "56:23",
+  "word": 2,
+  "old": "اللُّو͏ٔ͏ْلُوءِ",
+  "new": "اللُّو͏ٔ͏ْلُو͏ٔ͏ِ",
+  "why": "hamza printed on the waw; same sound",
+  "source": "15-line Pakistani print, read 25-12-2026 (research/verdicts.json)"
+ }
+]

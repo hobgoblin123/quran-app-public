@@ -1,0 +1,15 @@
+{
+  "typeCheckingMode": "basic",
+  "pythonVersion": "3.11",
+  "exclude": [
+    "research/src",
+    "**/node_modules",
+    "**/__pycache__",
+    "**/.venv",
+    "**/venv",
+    "**/tests",
+    "**/test_*.py"
+  ],
+  "venvPath": ".",
+  "venv": ".venv"
+}

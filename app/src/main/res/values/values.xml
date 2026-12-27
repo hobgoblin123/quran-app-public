@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DESIGN.md -->
+    <color name="ink">#000000</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="paper_warm">#FBF3E4</color>
+    <color name="maroon">#7A1F1F</color>
+    <color name="brown">#4A2C17</color>
+    <color name="tan">#E3C49A</color>
+
+    <string name="widget_empty">The Quran</string>
+    <string name="continue_reading">Continue reading</string>
+    <string name="widget_description">Your place in the Quran. Tap to continue reading.</string>
+
+    <style name="Quran" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="Quran.Cream">
+        <item name="android:windowBackground">@color/paper_warm</item>
+    </style>
+</resources>

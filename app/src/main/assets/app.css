@@ -1,0 +1,696 @@
+/* The reading screen and what stands around the page. Colours and fonts: DESIGN.md. */
+:root {
+  --maroon: #7A1F1F;
+  --brown: #4A2C17;
+  --header: 50px;
+  --bar: 56px;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url(atkinson.ttf);
+  font-weight: 200 800;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  box-sizing: border-box;
+  margin: 0;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.25rem/1.2 'Atkinson Hyperlegible Next', sans-serif;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#reading {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* the middle column is the camera hole: 178 to 233 px on a 411 px screen */
+header {
+  flex: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 55px minmax(0, 1fr);
+  align-items: center;
+  height: var(--header);
+}
+
+#surah {
+  grid-column: 1;
+  padding-left: 8px;
+  white-space: nowrap;
+}
+
+#where {
+  grid-column: 3;
+  overflow: hidden;
+  padding-right: 8px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+#view {
+  flex: 1;
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: none;
+}
+
+#track {
+  position: absolute;
+  inset: 0;
+  will-change: transform; /* else the Arabic is drawn anew for every movement of the finger */
+}
+
+.leaf {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--paper);
+}
+
+.leaf .qframe {
+  position: relative;
+  flex: none;
+}
+
+/* what stands before the fonts are ready: an empty frame of the right shape */
+.qframe > div:not(.qpage) {
+  height: 130vw;
+  max-height: calc(100vh - var(--header) - var(--bar) - 52px);
+}
+
+.ribbon {
+  position: absolute;
+  height: 30px;
+  fill: var(--paper);
+  stroke: var(--maroon);
+  stroke-width: 2.5;
+}
+
+.ribbon.solid {
+  fill: var(--maroon);
+}
+
+.plate {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--maroon);
+  color: var(--paper);
+  font-size: 20px;
+  line-height: 1;
+}
+
+.plate span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+button {
+  min-height: var(--bar);
+  border: 1px solid var(--tan);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+button:focus-visible {
+  outline: 3px solid var(--brown);
+  outline-offset: -3px;
+}
+
+button.main {
+  padding: 0 24px;
+  border-color: var(--maroon);
+  background: var(--maroon);
+  color: var(--paper);
+}
+
+nav {
+  flex: none;
+  position: relative;
+  display: flex;
+  height: var(--bar);
+}
+
+nav::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: var(--tan);
+}
+
+/* the icon stands left of the word, or above it when both do not fit */
+nav button {
+  flex: 1 1 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  column-gap: 6px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+nav svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+#mark[aria-pressed="true"] svg {
+  fill: var(--ink);
+}
+
+/* Home and the lists: what scrolls, over what never moves. Nothing scrolls under the camera. */
+#home,
+#list {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+#home {
+  padding-top: var(--header);
+}
+
+/* 4 not 12, so that Home with a plan and a finish still needs no scrolling on a screen that size */
+#home .scroll {
+  padding-bottom: 4px;
+}
+
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden auto;
+  padding: 0 12px 12px;
+  overflow-wrap: break-word;
+}
+
+.scroll p {
+  margin: 8px 0;
+}
+
+h1,
+h2 {
+  margin: 12px 0 8px;
+  font-size: 1.25rem;
+}
+
+[lang="ar"] {
+  font-family: Quran;
+  font-weight: 400;
+  line-height: 1.88;
+  white-space: nowrap;
+}
+
+/* the panel: the page's frame round the row the reader left. A button, so the whole of it is one control */
+#continue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: calc(100% + 24px);
+  margin: 0 -12px;
+  padding-bottom: 8px;
+  border-radius: 0;
+  text-align: left;
+}
+
+#continue .qpage {
+  display: block;
+  flex: none;
+  min-height: 64px;
+  white-space: normal;
+}
+
+#home-surah,
+#home-where {
+  align-self: stretch;
+}
+
+#continue .main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  min-height: var(--bar);
+  margin-top: 8px;
+  border-radius: 6px;
+  background: var(--maroon);
+  color: var(--paper);
+}
+
+#earlier,
+#to-calendar {
+  width: 100%;
+  margin-top: 8px;
+  padding: 4px 12px;
+  text-align: left;
+}
+
+/* the line above keeps its own space; so that it all fits without scrolling */
+#to-calendar {
+  margin-top: 0;
+}
+
+#to-calendar + h2 {
+  margin-top: 8px;
+}
+
+/* today's plan and the week, a line each */
+#days {
+  white-space: pre-line;
+}
+
+/* one cell a para, the first at the right, as the printed book runs */
+#cells {
+  display: flex;
+  direction: rtl;
+  gap: 2px;
+  margin-top: 12px;
+}
+
+.cell {
+  flex: 1;
+  height: 20px;
+  border: 1px solid var(--tan);
+}
+
+.cell > i {
+  display: block;
+  height: 100%;
+  background: var(--maroon);
+}
+
+#kept button,
+.item .go {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 4px 0;
+  text-align: left;
+}
+
+#kept button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 4px 12px;
+}
+
+.item [lang="ar"],
+#kept [lang="ar"] {
+  flex: none;
+  font-size: 1.4rem;
+  text-align: right;
+}
+
+.words {
+  display: block;
+  flex: 1;
+  min-width: 0;
+}
+
+.words span {
+  display: block;
+}
+
+.tabs {
+  flex: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 8px 12px;
+  border-top: 1px solid var(--tan);
+}
+
+#list h1 {
+  flex: none;
+  display: flex;
+  align-items: center;
+  height: var(--header);
+  margin: 0;
+  padding-left: 12px;
+}
+
+/* the reader's bar with only Home in it: the two empty places keep the button where it is there */
+#list nav > span {
+  flex: 1 1 0;
+}
+
+input[type="search"] {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: var(--bar);
+  margin-top: 4px;
+  padding: 0 12px;
+  border: 1px solid var(--tan);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  user-select: text;
+}
+
+/* the browser's cross is blue */
+input::-webkit-search-cancel-button {
+  filter: brightness(0);
+}
+
+input:focus-visible {
+  outline: 3px solid var(--brown);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-bottom: 1px solid var(--tan);
+}
+
+.item .go {
+  flex: 1;
+  border: 0;
+  border-radius: 0;
+}
+
+.number {
+  flex: none;
+  min-width: 1.9em;
+}
+
+.star {
+  flex: none;
+  width: 56px;
+  padding: 0;
+  border: 0;
+}
+
+.star svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: var(--maroon);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.star[aria-pressed="true"] svg {
+  fill: var(--maroon);
+}
+
+.item .remove,
+.item .putback {
+  flex: none;
+  margin: 4px 0;
+  padding: 0 10px;
+}
+
+#list .choice,
+#list .wide {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 4px 14px;
+  text-align: left;
+}
+
+#list .choice[aria-pressed="true"] {
+  border: 5px solid var(--maroon);
+  padding: 0 10px;
+  font-weight: 700;
+}
+
+#list .choice[aria-pressed="true"]::before {
+  content: "\2713  ";
+}
+
+/* two lines at most, left of the camera */
+#list h1.long {
+  box-sizing: border-box;
+  width: calc(50% - 27px);
+  font-size: 20px;
+  text-wrap: balance;
+}
+
+.pair {
+  display: flex;
+  gap: 8px;
+}
+
+.pair button {
+  flex: 1 1 0;
+  padding: 4px 8px;
+}
+
+.foot {
+  flex: none;
+  padding: 8px 12px;
+}
+
+.foot:empty {
+  display: none;
+}
+
+#list button:disabled {
+  border-color: transparent;
+  color: var(--brown);
+}
+
+table {
+  width: 100%;
+  table-layout: fixed;
+  border-spacing: 4px;
+}
+
+th,
+td {
+  height: 40px;
+  padding: 0;
+  border-radius: 6px;
+  font-weight: 400;
+  text-align: center;
+}
+
+td.read {
+  background: var(--tan);
+  font-weight: 700;
+}
+
+td.done {
+  background: var(--maroon);
+  color: var(--paper);
+  font-weight: 700;
+}
+
+td.today {
+  outline: 3px solid var(--brown);
+  outline-offset: 1px;
+}
+
+#failure {
+  margin: 0 0 12px;
+}
+
+#end,
+#licences {
+  box-sizing: border-box;
+  width: calc(100% - 32px);
+  padding: 20px;
+  text-align: left;
+}
+
+#end p {
+  margin: 0 0 20px;
+}
+
+#end button,
+#licences button {
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* as far from the top as the header is high: its text scrolls, and the camera is there */
+#licences {
+  max-height: calc(100% - 2 * var(--header));
+}
+
+#licences h2 {
+  margin-top: 0;
+}
+
+#licences pre {
+  margin: 0;
+  font: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+dialog {
+  padding: 0;
+  border: 2px solid var(--brown);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+#sheet {
+  width: 100%;
+  max-width: none;
+  max-height: 100%;
+  margin: auto 0 0;
+  border-width: 2px 0 0;
+}
+
+#sheet > div {
+  padding: 0 12px calc(12px + env(safe-area-inset-bottom));
+}
+
+#sheet h2 {
+  margin: 12px 0;
+  font-size: 1.5rem;
+}
+
+#sheet button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 8px;
+  padding: 4px 14px;
+  text-align: left;
+}
+
+#sheet button[aria-pressed="true"] {
+  border: 5px solid var(--maroon);
+  padding: 0 10px;
+  font-weight: 700;
+}
+
+#sheet button[aria-pressed="true"] span:last-child::before {
+  content: "\2713  ";
+}
+
+#sheet [lang="ar"] {
+  order: 1;
+}
+
+#check-host {
+  position: fixed;
+  top: 200%;
+  left: 0;
+  visibility: hidden;
+}
+
+#check-faults {
+  margin: 8px 0;
+  padding-left: 1.2em;
+}
+
+#check-versions {
+  color: var(--brown);
+}
+
+#notice {
+  box-sizing: border-box;
+  width: calc(100% - 32px);
+  padding: 20px;
+  text-align: left;
+}
+
+#notice p {
+  margin: 0 0 20px;
+}
+
+/* ---------- the page turned like a book: app.js places these ---------- */
+
+.cut { display: contents; }
+#under, #lift, #back { display: none; }
+
+/* --l: longer than any screen's diagonal */
+.book { --l: 1600px; }
+.book .cut {
+  display: block;
+  position: absolute;
+  inset: auto;
+  left: 0;
+  top: calc(-1 * var(--l));
+  width: var(--l);
+  height: calc(2 * var(--l));
+  overflow: hidden;
+  transform-origin: 0 50%;
+  will-change: transform;
+  pointer-events: none;
+}
+.book .leaf, #lift, #back {
+  inset: auto;
+  left: 0;
+  top: var(--l);
+  width: 100cqw;
+  height: 100cqh;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+.book .leaf { pointer-events: auto; }
+#view { container-type: size; }
+
+.lifted #under, .lifted #lift, .lifted #back { display: block; position: absolute; }
+
+/* the shade of the lifted page on the one below */
+#under {
+  left: -70px;
+  top: calc(-1 * var(--l));
+  width: 73px; /* 3px under the lifted page, else the joint shows as a pale line */
+  height: calc(2 * var(--l));
+  transform-origin: 70px 50%;
+  will-change: transform;
+  background: linear-gradient(to left, rgb(74 44 23 / 34%) 3px, rgb(74 44 23 / 12%) 24px, transparent);
+}
+/* and on itself */
+#lift { box-shadow: 0 0 26px rgb(74 44 23 / 45%); }
+
+/* the back of the paper: the frame shines through, the words do not */
+#back { overflow: hidden; background: linear-gradient(rgb(74 44 23 / 4%), rgb(74 44 23 / 4%)), var(--paper); }
+#back .qframe { position: absolute; opacity: .2; }
+#roll {
+  position: absolute;
+  left: 0;
+  top: calc(-1 * var(--l));
+  width: 90px;
+  height: calc(2 * var(--l));
+  transform-origin: 0 50%;
+  will-change: transform;
+  background: linear-gradient(to right, rgb(74 44 23 / 38%), rgb(74 44 23 / 10%) 14%, rgb(255 255 255 / 75%) 34%, rgb(74 44 23 / 7%) 66%, transparent);
+}
+.falling, .falling .cut, .falling .leaf, .falling #under, .falling #lift, .falling #back, .falling #roll {
+  transition: transform var(--fold) cubic-bezier(.3, .55, .35, 1);
+}

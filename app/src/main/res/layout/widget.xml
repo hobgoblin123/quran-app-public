@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- text sizes: a floor in dp (never too big for 2x1 with a large font), a ceiling in sp -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"
+        android:autoSizeMaxTextSize="32sp"
+        android:autoSizeMinTextSize="16dp"
+        android:autoSizeTextType="uniform"
+        android:breakStrategy="balanced"
+        android:gravity="center"
+        android:hyphenationFrequency="none"
+        android:text="@string/widget_empty"
+        android:textColor="@color/ink" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_weight="2"
+        android:autoSizeMaxTextSize="24sp"
+        android:autoSizeMinTextSize="16dp"
+        android:autoSizeTextType="uniform"
+        android:background="@drawable/widget_bar"
+        android:gravity="center"
+        android:maxLines="1"
+        android:paddingHorizontal="4dp"
+        android:text="@string/continue_reading"
+        android:textColor="@color/paper"
+        android:textStyle="bold" />
+</LinearLayout>

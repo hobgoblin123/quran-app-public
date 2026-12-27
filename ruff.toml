@@ -1,0 +1,21 @@
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "W", "I", "UP", "B", "C901", "PLR0912", "PLR0915"]
+
+# line length is not checked; `l` is used as a name
+ignore = ["E501", "E741"]
+
+[lint.mccabe]
+max-complexity = 15
+
+[lint.pylint]
+max-statements = 80
+max-branches = 15
+
+[lint.per-file-ignores]
+"**/tests/**" = ["B011"]
+
+[format]
+# leave the code blocks of Markdown files alone
+exclude = ["*.md", "*.markdown", "*.rst"]

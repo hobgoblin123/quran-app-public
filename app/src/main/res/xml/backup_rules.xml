@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the reader's record only: naming one file leaves everything else, the WebView's folder too, out -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="sharedpref" path="phone.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="sharedpref" path="phone.xml" />
+    </device-transfer>
+</data-extraction-rules>

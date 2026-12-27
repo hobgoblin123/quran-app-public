@@ -1,0 +1,119 @@
+/* One page of the Quran, filled by page.js. Colours and fonts: DESIGN.md. */
+:root {
+  --ink: #000000;
+  --paper: #FFFFFF;
+  --paper-warm: #FBF3E4;
+  --tan: #E3C49A;
+  --ayah: #DCE86A;
+  --maroon: #7A1F1F;
+  --rule: #8C7B6B;
+}
+
+:root[data-paper="cream"] {
+  --paper: var(--paper-warm);
+  --plate-wash: "";
+}
+
+/* 130% + 58% = the row height of 1.88em, so the baseline sits 1.30em below the row's top */
+@font-face {
+  font-family: Quran;
+  src: url(indopak.otf);
+  ascent-override: 130%;
+  descent-override: 58%;
+  line-gap-override: 0%;
+}
+
+/* as thick as the frame it is drawn after; the browser fits whole tiles on each side */
+.qframe {
+  box-sizing: border-box;
+  width: 100%;
+  --pad: 9px;
+  border: 26px solid var(--tan);
+  border-image: url(frame.svg) 100 / 26px round;
+  padding: 0 var(--pad);
+  /* 26px is no whole number of device pixels: the ground colour under the joins hides them */
+  background: linear-gradient(var(--paper), var(--paper)) padding-box, var(--tan);
+}
+
+.qframe:has(.opening) {
+  border-image-source: url(frame-opening.svg);
+  border-color: var(--maroon);
+  background-color: var(--maroon);
+}
+
+.qpage {
+  isolation: isolate;
+  direction: rtl;
+  font-family: Quran;
+  color: var(--ink);
+  text-rendering: geometricPrecision;
+}
+
+/* no overflow hidden anywhere: tall letters may cross the rule */
+.qpage .row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: var(--row);
+  line-height: var(--row);
+  white-space: nowrap;
+}
+
+.qpage .row + .row {
+  background: linear-gradient(var(--rule), var(--rule)) top / 100% 1px no-repeat;
+}
+
+/* a band from frame to frame; the ends are sized in em, as the rows are, so they keep their shape.
+   It hangs .2em below its row because some names reach that low */
+.qpage .row.head {
+  margin: 0 calc(-1 * var(--pad));
+  position: relative;
+  background-color: var(--tan);
+  border-image: url(head.svg) 0 160 fill / 0 1.6em / 0 0 .2em stretch;
+}
+
+/* The panel drawn in head.svg is white. On another paper, that colour is printed over it, inside the middle of its
+   outline; on white the box is not made, so the pixels are untouched. head.svg is 100 units to 1em and hangs .2em below */
+.qpage .row.head::after {
+  content: var(--plate-wash, none);
+  position: absolute;
+  inset: 0 0 -.2em;
+  background: var(--paper);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  clip-path: polygon(1.08em 1.04em, 1.56em .026em, calc(100% - 1.56em) .026em, calc(100% - 1.08em) 1.04em, calc(100% - 1.56em) 2.054em, 1.56em 2.054em);
+}
+
+.qpage .row.head + .row {
+  background: none;
+}
+
+/* what is left of a page after its last surah */
+.qpage .end {
+  background: url(star.svg) center / auto calc(var(--row) * 1.7) no-repeat;
+}
+
+.qpage .line {
+  flex: none;
+}
+
+/* the yellow disc inside the ring: the font draws the ring .345em from the mark's left, .22em above the baseline */
+.qpage .mark {
+  position: relative;
+}
+
+.qpage .mark:not(.bare)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: .055em;
+  top: .79em;
+  width: .58em;
+  height: .58em;
+  border-radius: 50%;
+  background: var(--ayah);
+}
+
+.qpage .mark.low::before {
+  top: .94em;
+}
